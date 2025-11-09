@@ -1,0 +1,9 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* optional small custom styles */
+html, body, #root {
+  height: 100%;
+  scroll-behavior: smooth;
+}
